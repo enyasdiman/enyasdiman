@@ -9,9 +9,3 @@
 ## About Me
 
 Electrical, Electronics & Communication Engineer focused on **RF/Microwave Engineering, Radar Systems, Electronic Warfare (EW), SIGINT/ELINT and AI-Driven Signal Processing**. Currently pursuing an **M.Sc. in Military Electronic Systems Engineering** at the Turkish National Defense University, working at the intersection of RF/radar hardware, FPGA/embedded systems and intelligent defense software.
-
----
-
-## Privacy & Portfolio Access
-
-Due to privacy and confidentiality reasons, personal contact details, full curriculum vitae and private R&D repositories are not publicly shared on this profile. They can be provided upon request strictly for **career opportunities**, **academic requirements** or **relevant professional evaluations**.
